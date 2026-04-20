@@ -14,11 +14,11 @@
       ],
       "settings": {
         "terminal.integrated.profiles.linux": {
-          "frappe bash": {
-            "path": "/bin/bash"
+          "frappe zsh": {
+            "path": "/bin/zsh"
           }
         },
-        "terminal.integrated.defaultProfile.linux": "frappe bash",
+        "terminal.integrated.defaultProfile.linux": "frappe zsh",
         "debug.node.autoAttach": "disabled",
         "sqltools.connections": [
           {
